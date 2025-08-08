@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Quiz Game</title>
+  </head>
+  <body>
+    <!-- Title -->
+    <h1>Quiz Game</h1>
+
+    <!-- Buttons Choices For Category -->
+    <div class="categories">
+      <div class="pickCatergory">
+        <h2>Choose Category</h2>
+        <button class="math" id="math" >Math</button>
+        <button class="science" id="science">
+          Science
+        </button>
+        <button class="history" id="history" >
+          History
+        </button>
+      </div>
+    </div>
+
+    <div class="popup" id="popup" style="display: none">
+      <div class="popup-inner">
+        <input
+          type="button"
+          name="Close"
+          class="s3-btn-close"
+          onclick="popupClose();"
+          value="&times;"
+        />
+        <h1 id="question-number" class="question-number"></h1>
+        <div class="questions" id="questions">
+          <h1 id="question" class="question"></h1>
+        </div>
+        <div id="answers">
+          <button onclick="checkAnswer('A')" id="a">A</button>
+          <button onclick="checkAnswer('B')" id="b">B</button>
+          <button onclick="checkAnswer('C')" id="c">C</button>
+          <button onclick="checkAnswer('D')" id="d">D</button>
+        </div>
+        <div id="result" class="result"></div>
+        <div id="gif-container"></div>
+
+      </div>
+    </div>
+
+   <audio id="cheer" src="CROWD CHEER SOUND EFFECT.mp3"></audio>
+   <audio id="correct" src="Correct Answer sound effect.mp3"></audio>
+  <audio id="wrong" src="wrong answer Sound effect No Copyright.mp3"></audio>
+
+
+    <script src="index.js" defer></script>
+  </body>
+</html>

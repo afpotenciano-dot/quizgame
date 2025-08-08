@@ -1,0 +1,121 @@
+html{
+    background-color: bisque;
+    text-align: center;
+    align-content: center;
+    justify-content: center;
+    display: flex;
+}
+
+h1{
+    font-size: 50px;
+    color: green;
+    font-family:cursive;
+    font-style: bold;
+}
+
+
+.categories{
+    width: 500px;
+    height: 400px;
+    background-color: white;
+    
+}
+.pickCatergory {
+    display: flex;
+    flex-direction: column;   /* Stack buttons vertically */
+    align-items: flex-start;  /* Align buttons to the left */
+    justify-content: flex-start; /* Align to the top (optional) */
+    gap: 10px;                /* Space between buttons */
+    height: 100%;
+    padding: 20px;            /* Optional: Add some space from the box edges */
+    text-align: center;
+
+}
+
+.pickCatergory h2 {
+    align-self: center; /* Center this element horizontally */
+    width: 100%;
+    text-align: center;
+    font-size: 30px;
+    color: blue;
+    font-family: cursive;
+}
+
+.pickCatergory button {
+    width: 470px;           /* Make buttons wider */
+    height: 40px;
+    background-color: white;
+    border: 1px solid black;
+    cursor: pointer;
+    margin-bottom: 50px;
+    font-size: 30px;
+    border-radius: 10px;
+
+    
+}
+
+.pickCatergory button:hover{
+    background-color: green;
+    width: 475px;
+} 
+
+.popup {
+  background: white;
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  z-index: 101;
+  width: 900px;
+  height: 760px;
+  margin: auto;
+  border-radius: 10px;
+}
+
+/* Make sure popup-inner is relative so button positions correctly */
+.popup-inner {
+  position: relative;
+  padding: 1em;
+}
+
+/* Close button styling */
+.s3-btn-close {
+  position: absolute;
+  top: 0.5em;
+  left: 0.5em;
+  background: black;
+  border: solid 2px white;
+  color: white;
+  cursor: pointer;
+  border-radius: 15px;
+  outline: none;
+}
+
+
+
+#answers button{
+ margin-bottom: 50px;
+
+    font-size: 30px;
+    border-radius: 10px;
+    width: 470px;           /* Make buttons wider */
+    height: 40px;
+}
+
+.question{
+        font-size: 20px;
+}
+
+.result{
+    color: green;
+    font-size: 20px;
+    font-family: cursive;
+}
+
+.question-number{
+    font-size: 50px;
+    color: black;
+    font-family:cursive;
+    font-style: bold;
+}
